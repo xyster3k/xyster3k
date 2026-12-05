@@ -2,60 +2,61 @@
   "categories": {
     "AI": 17,
     "automation": 6,
-    "data": 1,
+    "biomedical": 1,
+    "data": 2,
     "publishing": 1
   },
   "days": 365,
-  "generated_at": "2026-12-04T04:13:40Z",
+  "generated_at": "2026-12-05T11:54:34Z",
   "metric_sources": {
     "commit_graph_contributions": 192,
     "commit_search_incomplete": false,
     "commits": "commit_search_author_date",
     "pull_requests": "issue_search_author_created",
-    "restricted_contributions": 12417
+    "restricted_contributions": 12472
   },
   "privacy": "No repository names, URLs, commit messages, branches, or client names are published.",
   "setup_needed": false,
   "top_languages": [
     {
-      "bytes": 46360371,
+      "bytes": 46484153,
       "name": "TypeScript",
-      "percent": 57.4
+      "percent": 57.3
     },
     {
-      "bytes": 11675398,
+      "bytes": 11673270,
       "name": "JavaScript",
-      "percent": 14.5
+      "percent": 14.4
     },
     {
-      "bytes": 4958018,
+      "bytes": 5004945,
       "name": "Go",
-      "percent": 6.1
+      "percent": 6.2
     },
     {
-      "bytes": 4530258,
+      "bytes": 4680292,
       "name": "Python",
-      "percent": 5.6
+      "percent": 5.8
     },
     {
-      "bytes": 3920043,
+      "bytes": 3920364,
       "name": "HTML",
-      "percent": 4.9
+      "percent": 4.8
     },
     {
-      "bytes": 3246197,
+      "bytes": 3255357,
       "name": "PLpgSQL",
       "percent": 4.0
     }
   ],
   "totals": {
-    "accessible_repositories": 80,
+    "accessible_repositories": 81,
     "active_repositories": 71,
-    "commits": 10791,
-    "private_repositories": 69,
+    "commits": 10847,
+    "private_repositories": 70,
     "public_repositories": 11,
     "pull_requests": 56,
-    "restricted_contributions": 12417
+    "restricted_contributions": 12472
   },
   "user": "xyster3k"
 }
