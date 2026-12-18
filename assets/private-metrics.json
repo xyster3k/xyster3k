@@ -7,34 +7,34 @@
     "publishing": 1
   },
   "days": 365,
-  "generated_at": "2026-12-17T09:45:44Z",
+  "generated_at": "2026-12-18T09:32:32Z",
   "metric_sources": {
-    "commit_graph_contributions": 128,
+    "commit_graph_contributions": 105,
     "commit_search_incomplete": false,
     "commits": "commit_search_author_date",
     "pull_requests": "issue_search_author_created",
-    "restricted_contributions": 13685
+    "restricted_contributions": 13748
   },
   "privacy": "No repository names, URLs, commit messages, branches, or client names are published.",
   "setup_needed": false,
   "top_languages": [
     {
-      "bytes": 41132598,
+      "bytes": 41554734,
       "name": "TypeScript",
-      "percent": 34.4
+      "percent": 34.6
     },
     {
       "bytes": 34885363,
       "name": "HTML",
-      "percent": 29.2
+      "percent": 29.0
     },
     {
-      "bytes": 11112325,
+      "bytes": 11112673,
       "name": "JavaScript",
-      "percent": 9.3
+      "percent": 9.2
     },
     {
-      "bytes": 10351600,
+      "bytes": 10470676,
       "name": "Python",
       "percent": 8.7
     },
@@ -52,11 +52,11 @@
   "totals": {
     "accessible_repositories": 83,
     "active_repositories": 72,
-    "commits": 12001,
+    "commits": 12042,
     "private_repositories": 72,
     "public_repositories": 11,
-    "pull_requests": 51,
-    "restricted_contributions": 13685
+    "pull_requests": 48,
+    "restricted_contributions": 13748
   },
   "user": "xyster3k"
 }
