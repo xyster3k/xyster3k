@@ -7,56 +7,56 @@
     "publishing": 1
   },
   "days": 365,
-  "generated_at": "2026-12-18T09:32:32Z",
+  "generated_at": "2026-12-19T09:10:08Z",
   "metric_sources": {
-    "commit_graph_contributions": 105,
+    "commit_graph_contributions": 94,
     "commit_search_incomplete": false,
     "commits": "commit_search_author_date",
     "pull_requests": "issue_search_author_created",
-    "restricted_contributions": 13748
+    "restricted_contributions": 13793
   },
   "privacy": "No repository names, URLs, commit messages, branches, or client names are published.",
   "setup_needed": false,
   "top_languages": [
     {
-      "bytes": 41554734,
+      "bytes": 41953326,
       "name": "TypeScript",
-      "percent": 34.6
+      "percent": 34.3
     },
     {
-      "bytes": 34885363,
+      "bytes": 36329782,
       "name": "HTML",
-      "percent": 29.0
+      "percent": 29.7
     },
     {
-      "bytes": 11112673,
+      "bytes": 11112674,
       "name": "JavaScript",
-      "percent": 9.2
+      "percent": 9.1
     },
     {
       "bytes": 10470676,
       "name": "Python",
-      "percent": 8.7
+      "percent": 8.6
     },
     {
-      "bytes": 6862241,
+      "bytes": 6884302,
       "name": "Go",
-      "percent": 5.7
+      "percent": 5.6
     },
     {
-      "bytes": 5399519,
+      "bytes": 5631596,
       "name": "Swift",
-      "percent": 4.5
+      "percent": 4.6
     }
   ],
   "totals": {
     "accessible_repositories": 83,
     "active_repositories": 72,
-    "commits": 12042,
+    "commits": 12079,
     "private_repositories": 72,
     "public_repositories": 11,
-    "pull_requests": 48,
-    "restricted_contributions": 13748
+    "pull_requests": 47,
+    "restricted_contributions": 13793
   },
   "user": "xyster3k"
 }
